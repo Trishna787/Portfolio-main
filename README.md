@@ -15,5 +15,5 @@ This website highlights my journey, projects, and skills as an aspiring **Fronte
 
 ## 🚀 Live Demo
 👉 [View Portfolio]/https://trishna787.github.io/Portfolio-main/
-Filter deployments
+
 
