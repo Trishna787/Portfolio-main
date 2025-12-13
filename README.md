@@ -14,4 +14,6 @@ This website highlights my journey, projects, and skills as an aspiring **Fronte
 - **JavaScript**  
 
 ## 🚀 Live Demo
-👉 [View Portfolio]
+👉 [View Portfolio]/https://trishna787.github.io/Portfolio-main/
+Filter deployments
+
